@@ -150,6 +150,7 @@ flowchart TB
 - [MLE-bench](https://arxiv.org/abs/2410.07095) —— OpenAI。把 Kaggle 竞赛拿来评估 agent：奖牌线给出一条少见地干净、由人类校准的及格线。
 - [RE-Bench](https://arxiv.org/abs/2411.15114) —— METR。前沿 AI R&D 任务，配同等时间预算下的人类专家直接基线 —— 那条著名的 time-horizon 能力曲线就是在这个底座上校准的。
 - [PaperBench](https://arxiv.org/abs/2504.01848) —— OpenAI。从零复现一篇 ML 论文，由与原作者合写的 rubric 树打分 —— rubric 工程最严谨的形态。
+- [Bench-DoReMi](https://arxiv.org/abs/2612.04093) —— Gao 等（MBZUAI），预印本。LLM 在不用梯度的条件下修复 65 个有故障的图像、文本和表格模型；同一批修复任务在依次拿掉标注样例、工具和故障说明后重跑 —— 能看出分数有多少来自给 agent 的上下文（告知故障且可运行模型时通过率 62%，不告知故障且只能读权重时 4%）。
 
 ### 语音与多模态
 
