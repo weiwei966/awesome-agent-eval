@@ -150,6 +150,7 @@ The domain where frontier-safety frameworks set their automated-R&D thresholds �
 - [MLE-bench](https://arxiv.org/abs/2410.07095) — OpenAI. Kaggle competitions as agent evaluation: medal thresholds give an unusually clean human-calibrated bar.
 - [RE-Bench](https://arxiv.org/abs/2411.15114) — METR. Frontier AI R&D tasks with direct human-expert baselines under matched time budgets — the substrate the famous capability-horizon plots are calibrated on.
 - [PaperBench](https://arxiv.org/abs/2504.01848) — OpenAI. Replicate an ML paper from scratch, graded by rubric trees co-authored with the original authors — rubric engineering at its most rigorous.
+- [Bench-DoReMi](https://arxiv.org/abs/2612.04093) — Gao et al. (MBZUAI), preprint. LLM editors repair 65 faulty image, text and tabular models without gradients, and the same repair tasks are rerun while labeled examples, tools and fault disclosure are withheld — so you see how much of a score comes from the context the agent was given (62% pass with the fault disclosed and model runs allowed, 4% with the fault undisclosed and weights only).
 
 ### Voice & multimodal
 
