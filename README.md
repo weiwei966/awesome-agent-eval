@@ -176,6 +176,7 @@ Validate the validator: a judge is a model with its own failure modes, and "the 
 - [RewardBench 2](https://arxiv.org/abs/2506.01937) — AI2. The reward-model benchmark's harder second edition; judge and reward-model evaluation converging into one discipline.
 - [The Alternative Annotator Test](https://arxiv.org/abs/2501.10970) — The statistical procedure for the question every team asks: may we replace human annotators with a judge? Justify it, don't assume it.
 - [Who Validates the Validators?](https://arxiv.org/abs/2404.12272) — Shankar et al. EvalGen and the discovery of *criteria drift*: grading outputs changes the grader's criteria, so judge development is necessarily iterative with a human in the loop.
+- [Document grounding for AI assistants](https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/cohere-document-grounding) — NeoMundi. A vendor-reported synthetic comparison shows why fixed answers and passages help measure what a grounding judge catches and where it raises a false alert.
 
 ### Rubrics & open judge models
 
