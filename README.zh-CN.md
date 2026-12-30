@@ -122,6 +122,7 @@ flowchart TB
 - [AndroidWorld](https://github.com/google-research/android_world) —— Google。一堂抗污染设计课：真实 Android app 上的任务被参数化成数百万个变体，reward 从 OS 状态读取，而不是靠脆弱的 UI 匹配。
 - [BrowserGym](https://arxiv.org/abs/2412.05467) —— ServiceNow。把 WebArena、WorkArena 等统一到一个 gym 风格接口后面 —— 证明跨 benchmark 比较需要标准化的是 harness，不只是任务。
 - [BrowseComp-Plus](https://arxiv.org/abs/2508.06600) —— 把检索语料固定住的 deep-research 评估，终于可以把分数差异归因到 agent 身上，而不是搜索后端。
+- [TickCUA Boards](https://arxiv.org/abs/2612.44286) —— Sungguk Cha。反转提示顺序保留了每一帧图像，却改变了正确的点击目标。要求两种顺序都成功，就能检验智能体是否利用了事件顺序。
 
 ### 工具使用与 MCP
 
@@ -154,6 +155,7 @@ flowchart TB
 ### 语音与多模态
 
 - [τ-Voice](https://arxiv.org/abs/2603.13686) —— τ-bench 谱系走进全双工语音：文本模式下的胜任力在音频、噪音和口音面前崩塌 —— 能力不会跨模态迁移，一个结果讲完了这个列表的论点。
+- [AICC Bench](https://arxiv.org/abs/2612.30293) —— Sungguk Cha。按各时限内来电者已经听到的内容评分，能揭示语音助手开口很快却迟迟没有说出答案的情况。
 
 ## LLM-as-Judge
 

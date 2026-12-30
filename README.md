@@ -122,6 +122,7 @@ Grouped by domain. For each: what it measures and how verification works — the
 - [AndroidWorld](https://github.com/google-research/android_world) — Google. A lesson in contamination-resistant design: tasks across real Android apps are parameterized into millions of variations, with rewards read from OS state rather than brittle UI matching.
 - [BrowserGym](https://arxiv.org/abs/2412.05467) — ServiceNow. Unifies WebArena, WorkArena and others behind one gym-style interface — demonstrating that cross-benchmark comparison requires standardizing the harness, not just the tasks.
 - [BrowseComp-Plus](https://arxiv.org/abs/2508.06600) — Deep-research evaluation with the retrieval corpus held fixed, so you can finally attribute score differences to the agent rather than the search backend.
+- [TickCUA Boards](https://arxiv.org/abs/2612.44286) — Sungguk Cha. Reversing the alerts preserves every image but changes the correct click, so a paired score tests whether the agent used event order.
 
 ### Tool use & MCP
 
@@ -154,6 +155,7 @@ The domain where frontier-safety frameworks set their automated-R&D thresholds �
 ### Voice & multimodal
 
 - [τ-Voice](https://arxiv.org/abs/2603.13686) — The τ-bench lineage goes full-duplex voice: text-mode competence collapses under audio, noise, and accents — capability does not transfer across modality, which is this list's thesis in one result.
+- [AICC Bench](https://arxiv.org/abs/2612.30293) — Sungguk Cha. Scoring the words a caller has heard by each deadline shows how a fast first word can hide a late answer.
 
 ## LLM-as-Judge
 
